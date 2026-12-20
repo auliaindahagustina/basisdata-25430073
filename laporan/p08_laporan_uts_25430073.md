@@ -133,15 +133,9 @@ Dalam pengerjaan proyek ini, AI digunakan sebagai alat bantu untuk memahami kons
 
 Seluruh proses implementasi, pengujian, pemeriksaan hasil, dan penyesuaian proyek dilakukan dengan memeriksa kembali hasilnya secara langsung.
 
-## 9. Bukti Git
+## 10. Bukti Git (tautan repositori + hash commit)
+**Tautan repositori GitHub:** (https://github.com/auliaindahagustina/basisdata-25430073)
+**Hash commit Modul 7:** `45860d0`
+Pesan commit: p08 : uts proyek 1
 
-Repositori GitHub:
-
-https://github.com/auliaindahagustina/basisdata-25430073
-
-Branch: `main`
-
-Commit terakhir yang menjadi acuan:
-
-`28eeb18` — `p07 : SELECT dan fungsi skalar`
-
+![Bukti Push Github](./img/p08_buktipushGitHub.png.png)
